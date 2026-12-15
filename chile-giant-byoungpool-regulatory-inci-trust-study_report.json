@@ -865,5 +865,9 @@
       ],
       "conclusion": "Cette recherche confirme que, bien que la formulation Giant BYoungPool™ démontre une compatibilité technique supérieure avec les microclimats chiliens — notamment en termes de capacités d'hydratation non occlusive et d'apaisement UV —, sa pénétration sur le marché est entravée par des déficits structurels de confiance. Le NPS négatif (-15.0) signale que les divulgations réglementaires actuelles sont insuffisantes pour surmonter le scepticisme des consommateurs envers les actifs importés. Le succès sur le marché chilien nécessite un passage de la conformité passive à la transparence active, spécifiquement par la diffusion de rapports de laboratoire tiers et de recommandations de dermatologues. En abordant la barrière du « manque de données cliniques locales » (82,5 %) et en améliorant la visibilité de la concentration active de 57 %, RIMAN peut convertir les segments B2B à haute intention et les consommateurs finaux aisés en défenseurs loyaux, stabilisant ainsi la position de la marque dans le paysage concurrentiel des références standard de Vitamine C et de Niacinamide."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
